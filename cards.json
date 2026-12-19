@@ -1,0 +1,431 @@
+[
+    {
+        "type": "phrase",
+        "texte": "Mais quoi ?",
+        "contextes": [
+            "Tu réponds à quelqu'un qui t'appelle depuis 2 min",
+            "Tu te fais réveiller en pleine sieste",
+            "Tu apprends que tu as gagné au loto",
+            "Tu réponds à quelqu'un qui a terminé sa phrase par « mais… »",
+            "Ton boss te vire"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Putain !",
+        "contextes": [
+            "Tu insultes quelqu'un de prostitué",
+            "Tu viens de renverser ton café",
+            "MACRON EXPLOSION, MACRON ...",
+            "Tu apprends que tu es enceinte",
+            "Tu t'aperçois que tu as une tache sur ta chemise"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Ah ça, non",
+        "contextes": [
+            "Tu engueules ton fils",
+            "Ta copine essaye une robe qui ne lui va pas",
+            "Tu n'avais pas compris de quoi on parlait",
+            "Un vendeur te propose une extension de garantie",
+            "Tu es à un entretien d'embauche et on te demande si tu as déjà été viré"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Balthazar !",
+        "contextes": [
+            "Tu appelles ton majordome",
+            "Tu lui indiques qu'une voiture fonce sur lui",
+            "Tu détestes ce prénom",
+            "Tu l'accueilles comme un vieil ami après dix ans",
+            "Tu viens de comprendre que c'est lui le coupable"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Ta gueule !",
+        "contextes": [
+            "Tu apprends une dinguerie",
+            "Quelqu'un qui n'arrête pas de parler",
+            "Ton amie t'annonce être enceinte de triplés",
+            "Le coq du voisin chante à 5 h du matin",
+            "Tu entends le spoiler de ta série préférée"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Papa ?",
+        "contextes": [
+            "On t'annonce qui a planté ta voiture",
+            "Ta meilleure amie te présente son nouveau mec",
+            "Tu es perdu dans un supermarché et tu cherches ton père",
+            "Ton père a fait une blague nulle",
+            "Tu reconnais ton père sous le costume de père Noël"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Caro ?! La voisine ?",
+        "contextes": [
+            "C'est une ancienne amie que tu n'as pas vue depuis 10 ans",
+            "Tu apprends avec qui ton ex t'a trompé",
+            "Tu la surprends en train de manger ton repas du midi",
+            "Tu l'appelles dans une foule pour qu'elle s'arrête",
+            "Tu la vois sur scène avec ton artiste préféré"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "C'est quoi ce bruit ?",
+        "contextes": [
+            "Ta voiture fait un bruit qui coûte cher",
+            "Quelqu'un qui vient de péter et qui s'accuse lui-même",
+            "Tu entends les voisins faire l'amour",
+            "Tu es enquêteur sur une scène de crime",
+            "Tu es un nouveau parent à 4 h du mat"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "J'ai la flemme",
+        "contextes": [
+            "Tu refuses un plan que tu voulais vraiment faire",
+            "Tu repousses ton partenaire avec une excuse nulle",
+            "Ta mère te demande de descendre la poubelle",
+            "Tu es le Père Noël le 24 décembre à 23 h",
+            "On te demande de faire un discours au mariage de ton cousin"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Je suis pas saoul",
+        "contextes": [
+            "Tu tiens à peine debout contre un lampadaire",
+            "Tu n'es vraiment pas saoul",
+            "Tu es un pirate",
+            "Tu parles à un policier",
+            "Tu parles à ta copine/ton copain énervé(e)"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Il est où mon chargeur ?",
+        "contextes": [
+            "Tu es à 1 % de batterie et tu paniques",
+            "Tu interroges ton coloc que tu soupçonnes de l'avoir pris",
+            "Tu es chez quelqu'un que tu viens de rencontrer, il est 3 h du mat",
+            "Tu allais enfin avoir des nouvelles de ton crush",
+            "Tu es en direct à la télé et ton téléphone va s'éteindre"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "C'est pas moi.",
+        "contextes": [
+            "Tu as du Nutella plein la bouche",
+            "Tu es face au juge, très calme",
+            "Tu es accusé à tort d'un truc très grave",
+            "Tu viens de péter en pleine réunion",
+            "Ta mère t'accuse devant toute la famille et tu t'indignes"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Allô ?",
+        "contextes": [
+            "Tu décroches un numéro inconnu à 3 h du mat",
+            "Tu parles à ton papy qui n'entend rien",
+            "Tu es dans un tunnel et tu captes mal",
+            "Tu réponds à ton crush",
+            "Tu décroches alors que tu es censé être en réunion"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "On y va ?",
+        "contextes": [
+            "Tu es devant l'entrée de Disney",
+            "Tu t'enfuis de chez tes parents en pleine nuit",
+            "Tu es à un enterrement",
+            "Tu es le capitaine avant la finale",
+            "Tu attends depuis 3 h que tout le monde soit prêt"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Je t'aime.",
+        "contextes": [
+            "Tu le dis à ton chien",
+            "Tu le dis à un burger",
+            "Tu le dis à ton ex dans un vocal à 4 h du mat",
+            "Tu le dis à quelqu'un qui vient de te larguer",
+            "Ton coloc t'a ramené des pâtes alors que tu étais au fond du trou"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Et là, c'est le drame.",
+        "contextes": [
+            "Tu es le narrateur d'un documentaire animalier",
+            "Tu es un candidat de télé-réalité en confessionnal",
+            "Tu racontes un ragot à ta tante",
+            "Tu racontes ton week-end dans un vocal de 4 min",
+            "Tu es un rappeur qui pose sur un beat"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Attends, répète ?",
+        "contextes": [
+            "Tu es sourd",
+            "Tu as très bien entendu mais tu veux le forcer à avouer",
+            "On t'annonce que tu as gagné 1 million",
+            "Tu es prof et un élève vient de te répondre",
+            "Tu es bourré et tu n'as rien suivi"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Pardon.",
+        "contextes": [
+            "Tu bouscules quelqu'un dans le métro",
+            "Tu passes devant tout le monde dans une salle de cinéma",
+            "Tu as cassé le vase préféré de ta mère",
+            "Tu viens de gagner et tu t'excuses d'avoir gagné",
+            "Tu viens de bousculer quelqu'un exprès"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Bonjour.",
+        "contextes": [
+            "Tu es à l'accueil d'un hôtel de luxe",
+            "Tu te lèves à 14 h",
+            "Tu es agent de sécurité à l'aéroport",
+            "Tu croises ton ex",
+            "C'est ton premier jour de boulot"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "T'es sérieux ?",
+        "contextes": [
+            "Tu apprends que ton pote a vendu ta console",
+            "Tu es à la caisse et le client devant toi paie en pièces de 1 centime",
+            "Tu demandes à ton crush s'il t'a vraiment mis un vent",
+            "Tu es arbitre et un joueur te réclame un penalty",
+            "Tu viens de voir le prix d'un croissant à l'aéroport"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Tu fais quoi là ?",
+        "contextes": [
+            "Tu surprends ton coloc en train de danser tout seul",
+            "Tu retrouves ton chien dans la poubelle",
+            "Tu vois ton ex devant chez toi à 3 h du mat",
+            "Tu es un policier qui contrôle un cycliste en sens interdit",
+            "Tu es un parent qui découvre le dessin sur le mur"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Je gère.",
+        "contextes": [
+            "Tu viens de mettre le feu à la cuisine",
+            "Tu es un chirurgien débutant",
+            "Tu es à 5 minutes de rendre un devoir que tu n'as pas commencé",
+            "Tu tiens quatre verres, trois assiettes et un chat",
+            "Tu rassures ton pote qui vient de se casser le bras"
+        ]
+    },
+    {
+        "type": "son",
+        "texte": "Miaou",
+        "contextes": [
+            "Tu es un chat mafieux",
+            "Tu es un chat qui drague",
+            "Tu es un chat énervé",
+            "Tu es un chat blasé",
+            "Tu es un chat aristocrate"
+        ]
+    },
+    {
+        "type": "son",
+        "texte": "Pssst !",
+        "contextes": [
+            "Tu veux attirer l'attention discrètement",
+            "Tu es un pneu qui se dégonfle",
+            "Tu demandes à quelqu'un de faire moins de bruit",
+            "Tu es un aérosol",
+            "Tu es un serpent"
+        ]
+    },
+    {
+        "type": "son",
+        "texte": "Hé !",
+        "contextes": [
+            "Tu appelles un ami au loin",
+            "Tu te fais doubler dans une file d'attente",
+            "On te vole ton sac",
+            "On t'a bousculé",
+            "Tu es un supporter qui conteste l'arbitre"
+        ]
+    },
+    {
+        "type": "son",
+        "texte": "Aaaah !",
+        "contextes": [
+            "Tu es dans des montagnes russes",
+            "Tu viens de boire la première gorgée de bière de ta vie",
+            "Tu as vu une araignée géante",
+            "Tu viens de gagner au loto",
+            "Tu te fais chatouiller"
+        ]
+    },
+    {
+        "type": "son",
+        "texte": "Mmmh.",
+        "contextes": [
+            "Tu goûtes le meilleur plat de ta vie",
+            "Tu fais semblant d'écouter ton pote qui parle depuis 20 min",
+            "Tu es sceptique face à une excuse bidon",
+            "Tu croises le regard de ton crush",
+            "Tu acceptes de ranger ta chambre"
+        ]
+    },
+    {
+        "type": "son",
+        "texte": "Pouet pouet !",
+        "contextes": [
+            "Tu es un taxi parisien furieux",
+            "Tu es un clown pas très motivé",
+            "Tu es un canard qui drague",
+            "Tu es un jouet pour chien qui se fait mordre",
+            "Tu es une voiture de luxe qui se la pète"
+        ]
+    },
+    {
+        "type": "son",
+        "texte": "Wouhou !",
+        "contextes": [
+            "Tu es sur un toboggan géant",
+            "Tu fais la fête dans un bar de karaoké",
+            "Tu es un cowboy à cheval",
+            "Tu vois le chèque du loto",
+            "Tu viens d'avoir ton diplôme"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Lever les deux mains en l'air",
+        "contextes": [
+            "Tu te rends à la police",
+            "Ton équipe vient de marquer",
+            "Tu montres que tu n'y es pour rien",
+            "Tu fais un « stop » à une voiture",
+            "Tu vénères ton dieu"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Tirer la langue",
+        "contextes": [
+            "Tu es un enfant qui se moque",
+            "Tu es un sportif en plein effort",
+            "Tu es chez le médecin",
+            "Tu goûtes un plat horrible",
+            "Tu es un chien en été"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Se frotter les mains",
+        "contextes": [
+            "Tu as très froid",
+            "Tu es un méchant qui prépare un plan",
+            "Tu vas manger ton plat préféré",
+            "Tu es un vendeur qui voit un client riche",
+            "Tu as les mains sales"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Applaudir très lentement",
+        "contextes": [
+            "Tu es ironique face à une grosse bêtise",
+            "Tu es un méchant de film qui félicite le héros",
+            "Tu es ému par un discours de mariage",
+            "Tu es le seul à applaudir à un spectacle",
+            "Tu félicites quelqu'un qui a mis 12 essais pour garer sa voiture"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Faire semblant de tenir un micro",
+        "contextes": [
+            "Tu es un rappeur en concert",
+            "Tu es au karaoké et tu ne sais pas chanter",
+            "Tu es journaliste en direct d'une tempête",
+            "Tu fais un discours de mariage",
+            "Tu es un enfant qui rêve de devenir célèbre"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Faire un câlin",
+        "contextes": [
+            "Tu fais un câlin à un ours",
+            "Tu retrouves ton ex à l'aéroport",
+            "Tu consoles un pote qui pleure",
+            "Tu fais un câlin à un arbre",
+            "Tu es une mamie qui serre trop fort"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Sauter sur place",
+        "contextes": [
+            "Tu t'échauffes avant un match",
+            "Tu as gagné au loto",
+            "Tu as envie de faire pipi",
+            "Tu es un enfant impatient",
+            "Tu as vu une souris"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Se gratter la tête",
+        "contextes": [
+            "Tu ne comprends pas un exercice de maths",
+            "Tu as des poux",
+            "Tu es un singe",
+            "Tu cherches où tu as garé ta voiture",
+            "Tu fais semblant de réfléchir devant ton crush"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Se boucher le nez",
+        "contextes": [
+            "Quelqu'un enrhumé",
+            "Quelqu'un ému aux larmes",
+            "Un clown dans un numéro",
+            "Quelqu'un à côté d'une odeur terrible",
+            "Un enfant qui pleure"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Faire un doigt d'honneur",
+        "contextes": [
+            "Tu t'adresses à un conducteur qui t'a coupé la route",
+            "Tu es derrière un prof qui a le dos tourné",
+            "Tu es une star de rap devant la foule",
+            "Tu salues ton voisin que tu détestes",
+            "Tu es un enfant qui vient de découvrir ce geste"
+        ]
+    }
+]

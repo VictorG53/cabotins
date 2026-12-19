@@ -1,0 +1,8 @@
+# Blueprint Render : « New + > Blueprint » sur le dépôt GitHub crée le service tout seul.
+services:
+  - type: web
+    name: cabotins
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
