@@ -603,5 +603,60 @@
             "Tu te réveilles à l'hôpital",
             "Ta mamie te demande quand tu ramènes quelqu'un"
         ]
+    },
+    {
+        "type": "geste",
+        "texte": "Lever le pouce",
+        "contextes": [
+            "Tu fais du stop en pleine campagne",
+            "Ta daronne te demande si son plat est bon",
+            "T'es plongeur à 20 mètres de fond",
+            "Ton pote galoche quelqu'un et croise ton regard",
+            "T'es un empereur romain devant un gladiateur"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Se mordre la lèvre",
+        "contextes": [
+            "Ton crush enlève son pull",
+            "Tu te retiens de rire à un enterrement",
+            "Tu vois arriver une raclette",
+            "T'attends le résultat d'un tir au but",
+            "Tu viens d'envoyer « toi aussi » au serveur"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Faire « non » avec l'index",
+        "contextes": [
+            "T'es videur en boîte",
+            "Ton gosse approche sa main de la prise",
+            "T'es basketteur après un contre",
+            "Quelqu'un tente de piquer dans tes frites",
+            "T'es un T-Rex prof de maths"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Se cacher les yeux avec les mains",
+        "contextes": [
+            "Tu joues à cache-cache",
+            "Tes parents se roulent une pelle",
+            "Ton équipe tire un penalty",
+            "Tu fais coucou à un bébé",
+            "Ton pote se change devant toi"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Taper du pied",
+        "contextes": [
+            "T'attends ton pote depuis 45 minutes",
+            "T'es à un concert de country",
+            "Y a une araignée dans ton salon",
+            "T'es un lapin",
+            "T'as 4 ans et on te refuse un Kinder"
+        ]
     }
 ]
