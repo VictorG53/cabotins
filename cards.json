@@ -537,5 +537,71 @@
             "Tu viens de marcher sur un Lego",
             "Tu montes dans l'ascenseur après un collègue qui a vidé son parfum"
         ]
+    },
+    {
+        "type": "phrase",
+        "texte": "J'arrive !",
+        "contextes": [
+            "T'es encore sous la douche",
+            "Le livreur sonne",
+            "Tu cours après ton bus",
+            "T'es aux toilettes et ta mère crie « à table »",
+            "T'es un super-héros en pyjama"
+        ]
+    },
+    {
+        "type": "son",
+        "texte": "Oh oh…",
+        "contextes": [
+            "Ton message part dans le groupe famille",
+            "T'es astronaute et un bouton clignote",
+            "Y a plus de PQ",
+            "T'es un Télétubbies",
+            "Tu entends ton pantalon craquer"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Envoyer un bisou avec la main",
+        "contextes": [
+            "T'es Miss France",
+            "Tu quittes un repas de famille",
+            "Ton crush passe en scooter",
+            "T'es un chef qui a goûté sa sauce",
+            "Tu viens de marquer contre ton ex"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Ça passe.",
+        "contextes": [
+            "T'essayes de rentrer dans ton jean d'il y a 3 ans",
+            "Tu fais un créneau entre deux Porsche",
+            "Tu goûtes un yaourt périmé depuis un mois",
+            "Tu récupères ton contrôle avec 10/20",
+            "Ton pote te demande ton avis sur sa nouvelle coupe"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Devine quoi.",
+        "contextes": [
+            "T'as un test de grossesse à la main",
+            "Tu viens de te faire virer",
+            "Ton pote et toi, vous adorez les potins",
+            "Tu reviens de chez le coiffeur avec un bonnet",
+            "T'as cassé la console de ton coloc"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Ça fait combien de temps ?",
+        "contextes": [
+            "Tu croises un pote du collège",
+            "Tu trouves un tupperware au fond du frigo",
+            "T'es à côté d'un gars qui fait la planche à la salle",
+            "Tu te réveilles à l'hôpital",
+            "Ta mamie te demande quand tu ramènes quelqu'un"
+        ]
     }
 ]
