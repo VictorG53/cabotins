@@ -427,5 +427,115 @@
             "Tu salues ton voisin que tu détestes",
             "Tu es un enfant qui vient de découvrir ce geste"
         ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Oh, fallait pas !",
+        "contextes": [
+            "Ta mamie t'offre le même pull pour la 4e année",
+            "On te file les clés d'une Ferrari",
+            "Ton chat pose un pigeon mort sur ton oreiller",
+            "Ton ex débarque à ton anniv avec un paquet",
+            "Ton pote te laisse l'addition de toute la table"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "C'est à qui ce truc ?",
+        "contextes": [
+            "Tu trouves un string sous le canap",
+            "T'es prof et un avion en papier atterrit sur ton bureau",
+            "Il reste une dernière part de pizza",
+            "Tu tombes sur un dentier dans le frigo",
+            "Y a un bébé inconnu dans ton caddie"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Ça sent le poulet.",
+        "contextes": [
+            "Tu débarques chez ta mamie un dimanche",
+            "T'es en plein cambriolage et t'entends une sirène",
+            "Ton coiffeur oublie le lisseur sur ta mèche",
+            "T'es végé chez tes beaux-parents",
+            "T'es une poule à côté d'un barbecue"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Encore toi ?!",
+        "contextes": [
+            "Tu retombes sur le même contrôleur, toujours sans ticket",
+            "Le serveur, c'est ton date claqué d'hier",
+            "Un pigeon squatte encore ton balcon",
+            "T'es médecin et le même patient a un Lego dans le nez",
+            "Le livreur sonne pour la troisième fois de la soirée"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "Vas-y, toi first.",
+        "contextes": [
+            "T'es avec ton pote devant une maison hantée",
+            "Ton coloc a testé une recette TikTok",
+            "T'es en haut d'un plongeoir de 10 mètres",
+            "Faut annoncer à ta daronne que la télé est pétée",
+            "Vous êtes deux devant le dernier WC libre"
+        ]
+    },
+    {
+        "type": "phrase",
+        "texte": "C'est chaud.",
+        "contextes": [
+            "Tu croques dans une patate à raclette",
+            "Tu checkes ton compte en banque",
+            "Ton pote a envoyé 14 messages à son ex",
+            "Tu te retrouves au sauna avec ton boss",
+            "Tu poses tes cuisses sur un siège en cuir en plein mois d'août"
+        ]
+    },
+    {
+        "type": "son",
+        "texte": "Chut !",
+        "contextes": [
+            "T'es bibliothécaire",
+            "Ton bébé vient enfin de s'endormir",
+            "20 personnes sont planquées pour un anniv surprise",
+            "Ton mec ronfle",
+            "Ton pote commence à balancer ton secret"
+        ]
+    },
+    {
+        "type": "son",
+        "texte": "Hum hum.",
+        "contextes": [
+            "T'es prof et ta classe part en vrille",
+            "T'as une miette coincée dans la gorge",
+            "Tu captes deux collègues en train de se pécho",
+            "Tu vas faire un discours à un mariage",
+            "Ton collègue imite le boss, qui est juste derrière lui"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Faire un clin d'œil",
+        "contextes": [
+            "T'as une poussière dans l'œil",
+            "Tu vends des voitures d'occasion",
+            "T'es un papy qui glisse un billet à son petit-fils",
+            "Tu triches à la belote avec ton binôme",
+            "Tu croises un inconnu dans les douches de la piscine"
+        ]
+    },
+    {
+        "type": "geste",
+        "texte": "Fermer les yeux et inspirer très fort",
+        "contextes": [
+            "Tu passes devant une boulangerie",
+            "T'es prof de yoga",
+            "Ton gosse a repeint le chien",
+            "Tu viens de marcher sur un Lego",
+            "Tu montes dans l'ascenseur après un collègue qui a vidé son parfum"
+        ]
     }
 ]
