@@ -126,12 +126,17 @@ function Play({ s }) {
 function Vote({ s }) {
   const active = byId(s, s.activeId);
   const [sel, setSel] = useState(-1);
-  if (s.me === s.activeId) return html`<main class="screen">
-    <${Head} s=${s} />
-    <div class="center" style="gap:26px"><div class="popcorn" aria-hidden="true"><${Ic} n="hourglass" s=${84} /></div>
-      <h1 class="t">Les autres votent…<br /><em>(${s.voted} / ${s.voters})</em></h1>
-      <p class="doux" style="font-size:20px">Chut ! Pas un indice, pas une grimace.</p></div>
-    <div class="status" role="status"><span class="t">Qui a voté ?</span><${Who} s=${s} /></div>
+  // Joueur actif : voit les propositions soumises aux autres (lecture seule), la sienne mise en avant.
+  if (s.me === s.activeId) return html`<main class="screen" style="gap:14px"><${Head} s=${s} />
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <h1 class="t" style="font-size:30px;line-height:1.12">Les autres votent…<br /><span style="color:var(--jaune)">(${s.voted} / ${s.voters})</span></h1>
+      <p class="doux" style="font-size:16px">${KIND[s.type].vote} : ${s.type === 'phrase' ? `« ${s.texte} »` : s.texte}</p>
+      <p class="doux" style="font-size:16px">Voici leurs propositions. Chut ! Pas un indice.</p></div>
+    <div class="answers">${s.options.map((o, i) => html`
+      <div class="ans ${o === s.card.contexte ? 'sel' : 'dim'}">
+        <span class="l" aria-hidden="true" style="background:${LETTERS[i][1]}">${LETTERS[i][0]}</span><span class="t" style="font-family:inherit;font-size:inherit">${o}</span>
+        ${o === s.card.contexte && html`<span class="ck" role="img" aria-label="ton contexte"><${Ic} n="lock" s=${24} /></span>`}</div>`)}</div>
+    <div class="grow"><div class="status" role="status"><span class="t">Qui a voté ?</span><${Who} s=${s} /></div></div>
   <${MiniLogo} /></main>`;
   const done = s.myVote !== undefined;
   const cur = done ? s.myVote : sel;
@@ -155,7 +160,8 @@ function Result({ s }) {
   const n = s.correct.length;
   // Bonne réponse d'abord, puis les fausses pistes dans l'ordre d'origine.
   const order = [s.answer, ...s.options.map((_, i) => i).filter((i) => i !== s.answer)];
-  const ranking = [...s.players].sort((a, b) => b.score - a.score);
+  // Points du tour uniquement : le total reste secret jusqu'au podium (tri par gain, pas par score).
+  const ranking = [...s.players].sort((a, b) => (s.gains[b.id] || 0) - (s.gains[a.id] || 0));
   return html`<main class="screen" style="gap:12px;padding-top:18px">
     <div class="row"><h1 style="font-size:28px">Résultat</h1><span class="turn">Tour ${s.turn + 1} / ${s.total}</span></div>
     <ul class="res">${order.map((i, k) => {
@@ -167,10 +173,10 @@ function Result({ s }) {
         ${voters.length > 0 && html`<div class="chips">${voters.map((p) => html`<span class="chip"><${Av} p=${p} s=${22} />${p.name}</span>`)}</div>`}</li>`;
     })}</ul>
     <div class="banner" role="status">${n ? html`<${Ic} n="star" s=${22} /> ${plural(n, 'bonne')} réponse${n > 1 ? 's' : ''}, ${active.name} gagne ${plural(n, 'pt')}` : `Personne n'a trouvé… 0 pt pour ${active.name}`}</div>
-    <div><h2 class="doux" style="font-size:14px;font-family:inherit;font-weight:700;margin-bottom:6px">Classement provisoire</h2>
-      <ol class="rank">${ranking.map((p) => html`<li class=${p.connected ? '' : 'off'}><${Av} p=${p} s=${34} /><span style="max-width:100%;overflow:hidden;text-overflow:ellipsis">${p.name}</span>
-        <span class="n">${p.score}</span>${s.gains[p.id] ? html`<span class="g">+${s.gains[p.id]}</span>` : html`<span class="doux">=</span>`}</li>`)}</ol></div>
-    <div class="grow">${host ? html`<button class="btn" style="min-height:60px" onClick=${() => send('next')}>${last ? 'Voir le podium' : 'Tour suivant →'}</button>`
+    <div><h2 class="doux" style="font-size:14px;font-family:inherit;font-weight:700;margin-bottom:6px">Points de ce tour</h2>
+      <ol class="rank">${ranking.map((p) => html`<li class=${p.connected ? '' : 'off'}><${Av} p=${p} s=${34} /><span style="max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis">${p.name}</span>
+        <span class=${s.gains[p.id] ? 'g' : 'doux'}>+${s.gains[p.id] || 0}</span></li>`)}</ol></div>
+    <div class="grow sticky bas">${host ? html`<button class="btn" style="min-height:60px" onClick=${() => send('next')}>${last ? 'Voir le podium' : 'Tour suivant →'}</button>`
       : html`<${Wait}>En attente de l'hôte…<//>`}</div>
   <${MiniLogo} /></main>`;
 }
